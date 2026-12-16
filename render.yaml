@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: khandi-x
+    env: python
+    buildCommand: echo ok
+    startCommand: python3 app.py
+    plan: free
